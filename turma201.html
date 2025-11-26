@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Turma 201 - Assistente de Manutenção</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css" />
+</head>
+
+<body>
+
+<div class="hero-bg"></div>
+
+<!-- COPIA EXATA DO SEU MENU PRINCIPAL -->
+<nav class="navbar navbar-expand-lg fixed-top navbar-dark">
+    <div class="container-fluid">
+        <a class="navbar-brand d-flex align-items-center" href="../index.html">
+            <img src="../imagens/logo.png" alt="Logo da Escola" class="logo" />
+            <span class="neon-text">FIC - Informática</span>
+        </a>
+        <div class="collapse navbar-collapse justify-content-end align-items-center">
+            <ul class="navbar-nav mb-2 mb-lg-0">
+                <li class="nav-item"><a class="nav-link" href="../index.html#disciplinas">Disciplinas</a></li>
+                <li class="nav-item"><a class="nav-link" href="../index.html#projetos">Projetos</a></li>
+                <li class="nav-item"><a class="nav-link" href="turma201.html">Turma 201</a></li>
+            </ul>
+            <button class="btn btn-outline-info ms-3 menu-toggle" id="menuToggle">☰</button>
+        </div>
+    </div>
+</nav>
+
+<!-- MENU LATERAL (copia exata do seu HTML) -->
+<div id="sideMenu" class="side-menu">
+    <button class="close-btn" id="closeMenu">×</button>
+    <ul class="list-unstyled mt-4">
+        <li><a href="../index.html#objetivos">Objetivos</a></li>
+        <li><a href="../index.html#perfil">Perfil Profissional</a></li>
+        <li><a href="../index.html#infraestrutura">Infraestrutura</a></li>
+        <li><a href="../index.html#disciplinas">Disciplinas</a></li>
+        <li><a href="../index.html#projetos">Projetos</a></li>
+        <li><a href="turma.html">Turma 201</a></li>
+    </ul>
+</div>
+
+<header class="hero d-flex flex-column justify-content-center align-items-center text-center text-light">
+    <div class="overlay"></div>
+    <div class="container" style="position:relative; z-index:2;">
+        <h1 class="display-6 neon-text mb-2">Turma 201 — 2025</h1>
+    </div>
+</header>
+
+<main class="container my-5">
+    <section class="mb-5 section">
+        <h2 class="h5 neon-text mb-4">Alunos da Turma</h2>
+
+        <div class="row g-4">
+
+            <!-- Modelo de aluno — repita quantos quiser -->
+            <div class="col-md-3 col-sm-6">
+                <div class="card bg-dark text-light border-info neon-card text-center p-2">
+                    <img src="../img/turma/exemplo.jpg" class="img-fluid mb-2 rounded" alt="Foto do aluno">
+                    <h6 class="small fw-bold">Barbara Bottega Soares</h6>
+                </div>
+            </div>
+            <div class="col-md-3 col-sm-6">
+                <div class="card bg-dark text-light border-info neon-card text-center p-2">
+                    <img src="../img/turma/exemplo.jpg" class="img-fluid mb-2 rounded" alt="Foto do aluno">
+                    <h6 class="small fw-bold">Barbara Bottega Soares</h6>
+                </div>
+            </div>
+
+            <!-- copie e cole este bloco para todos -->
+        </div>
+
+    </section>
+</main>
+
+<footer class="text-center py-3 border-top border-info">
+    <div class="container small text-info">
+        <div>Secretaria de Estado da Educação — Superintendência da Educação Profissional</div>
+        <div>Instituto Estadual de Educação Vicente Dutra</div>
+        <div>© 2025 - FIC Assistente de Manutenção</div>
+       
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../script.js"></script>
+
+</body>
+</html>
